@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": 1,
+    "name": "Cardiology",
+    "description": "Specialized care for heart and cardiovascular conditions.",
+    "icon": "♥"
+  },
+  {
+    "id": 2,
+    "name": "Neurology",
+    "description": "Diagnosis and treatment of brain and nervous system conditions.",
+    "icon": "✚"
+  },
+  {
+    "id": 3,
+    "name": "Pediatrics",
+    "description": "Healthcare services for infants, children and teenagers.",
+    "icon": "✿"
+  },
+  {
+    "id": 4,
+    "name": "Orthopedics",
+    "description": "Treatment for bones, joints and muscles.",
+    "icon": "＋"
+  },
+  {
+    "id": 5,
+    "name": "Dermatology",
+    "description": "Care for skin, hair and nail conditions.",
+    "icon": "◈"
+  },
+  {
+    "id": 6,
+    "name": "General Medicine",
+    "description": "Primary healthcare and general medical consultations.",
+    "icon": "✚"
+  }
+]
